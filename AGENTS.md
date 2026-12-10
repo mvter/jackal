@@ -16,6 +16,7 @@ Online version of the board game "Jackal" (Шакал): a .NET 11 rules engine w
 | `Jackal.BotArena/` | Console app that runs many bot-vs-bot games and prints win rates. |
 | `Front/` | React 18 + Vite + Redux Toolkit/redux-saga + react-bootstrap client. |
 | `configs/` | Production nginx: serves `Front/dist`, proxies `/api` and `/gamehub` to `localhost:5130`. |
+| `docs/jackal.su/` | Rules of the board game as published at https://jackal.su/rules (the README's rules link): the Markdown text of most of them, one file per page or tile. **They are close to, but not the same as, the rules the game implements**: some rules differ, so the code remains the reference for what the game does. `*-check.md` files are audits of the code against one rule file, not site text. |
 | `scripts/gpt_test_bot_v1.py` | Standalone MCTS bot that plays through the public API. **It targets production by default** (`SERVER_URL = "https://jackal.team"`, login `gpt_test_1`); point it at a local server before running it. |
 
 Host, tests and arena all reference `Jackal.Core`; `Jackal.Core` references none of them.
